@@ -35,9 +35,9 @@ export default function ProjectCard({
         </figure>
 
         {/* details */}
-        <figcaption className="flex h-full flex-col gap-2 rounded-b-md bg-slate-100 p-3 text-center dark:bg-indigo-900">
+        <article className="flex h-full flex-col gap-2 rounded-b-md bg-slate-100 p-3 text-center dark:bg-indigo-900">
           {/* title */}
-          <p className="text-center text-xl font-semibold">{title}</p>
+          <h2 className="text-center text-xl font-semibold">{title}</h2>
 
           {/* description */}
           <p>{description}</p>
@@ -55,7 +55,7 @@ export default function ProjectCard({
               );
             })}
           </section>
-        </figcaption>
+        </article>
       </Link>
     </article>
   );

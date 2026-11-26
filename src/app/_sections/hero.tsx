@@ -6,7 +6,7 @@ export default function Hero() {
   return (
     <section className="relative min-h-screen w-full">
       {/* background  */}
-      <article className="absolute inset-0 -z-10 bg-neutral-100 dark:bg-indigo-950"></article>
+      <div className="absolute inset-0 -z-10 bg-neutral-100 dark:bg-indigo-950"></div>
 
       {/* navbar */}
       <article className="absolute z-30 w-full">
@@ -15,14 +15,14 @@ export default function Hero() {
 
       {/* introduction */}
       <article className="absolute inset-0 z-20 flex flex-col items-center justify-center text-center">
-        <article className="mt-14 space-y-5">
+        <section className="mt-14 space-y-5">
           {/* name */}
-          <p className="bg-sky-600 bg-clip-text text-3xl font-bold text-transparent md:text-5xl">
+          <h1 className="bg-sky-600 bg-clip-text text-3xl font-bold text-transparent md:text-5xl">
             Razan Mahmoud Fahmi
-          </p>
-          <h1 className="text-center text-2xl font-semibold text-sky-700 dark:text-slate-300">
-            Frontend Developer
           </h1>
+          <p className="text-center text-2xl font-semibold text-sky-700 dark:text-slate-300">
+            Frontend Developer
+          </p>
 
           {/* Stack buttons */}
           <section className="flex flex-wrap items-center justify-center gap-4">
@@ -37,7 +37,7 @@ export default function Hero() {
               );
             })}
           </section>
-        </article>
+        </section>
 
         {/* down Arrow */}
         <article className="z-30 mt-14 flex items-center justify-center">
